@@ -75,3 +75,8 @@ Our testing process is designed to ensure the robustness and correctness of the 
 
 ## Authors
 C#24 : [Mael EZANIC](https://github.com/Mezanic) | [Clément CALLEJON](https://github.com/ClaymeCall)
+
+## AI Usage Disclosure
+
+This project was developed entirely without AI assistance: no AI code generation tools or AI-assisted programming were used.
+
